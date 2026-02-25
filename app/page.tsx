@@ -1,10 +1,10 @@
 "use client";
 
 import { useState } from "react";
-import LogoForm from "@/src/components/LogoForm";
-import LogoResult from "@/src/components/LogoResult";
-import Header from "@/src/components/Header";
-import { LogoRequest, LogoResult as ILogoResult } from "@/src/lib/types";
+import LogoForm from "../src/components/LogoForm";
+import LogoResult from "../src/components/LogoResult";
+import Header from "../src/components/Header";
+import { LogoRequest, LogoResult as ILogoResult } from "../src/lib/types";
 
 export default function Home() {
   const [result, setResult] = useState<ILogoResult | null>(null);
